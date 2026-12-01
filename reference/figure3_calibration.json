@@ -1,0 +1,102 @@
+{
+  "row_range": [
+    123,
+    7122
+  ],
+  "width_in": 5.75,
+  "min_font_pt": 8.0,
+  "simulation_hours": [
+    120,
+    7119
+  ],
+  "non_winter_rows": [
+    [
+      123,
+      3422
+    ],
+    [
+      5583,
+      7122
+    ]
+  ],
+  "winter_rows": [
+    [
+      3423,
+      5582
+    ]
+  ],
+  "stats": {
+    "(a)": {
+      "MAPE": 13.003903745953707,
+      "n": 7000
+    },
+    "(b)": {
+      "MAPE": 11.616039958963906,
+      "n": 7000
+    },
+    "(c)": {
+      "observed_median": 14.2,
+      "simulated_median": 11.76,
+      "observed_n": 4840,
+      "simulated_n": 4840,
+      "observed_iqr": 4.399999999999999,
+      "simulated_iqr": 3.0199999999999996
+    },
+    "(d)": {
+      "observed_median": 8.41,
+      "simulated_median": 8.203,
+      "observed_n": 4840,
+      "simulated_n": 4840,
+      "observed_iqr": 4.010000000000001,
+      "simulated_iqr": 3.5115
+    },
+    "(e)": {
+      "observed_median": 0.08,
+      "simulated_median": 0.05556,
+      "observed_n": 4840,
+      "simulated_n": 4840,
+      "observed_iqr": 0.07999999999999999,
+      "simulated_iqr": 0.012545
+    },
+    "(f)": {
+      "observed_median": 0.7,
+      "simulated_median": 0.301,
+      "observed_n": 4840,
+      "simulated_n": 4840,
+      "observed_iqr": 0.61,
+      "simulated_iqr": 0.23669999999999997
+    },
+    "(g)": {
+      "observed_median": 12.9,
+      "simulated_median": 12.72,
+      "observed_n": 2160,
+      "simulated_n": 2160,
+      "observed_iqr": 1.8999999999999986,
+      "simulated_iqr": 3.1899999999999995
+    },
+    "(h)": {
+      "observed_median": 9.74,
+      "simulated_median": 9.578,
+      "observed_n": 2160,
+      "simulated_n": 2160,
+      "observed_iqr": 2.0999999999999996,
+      "simulated_iqr": 1.7439999999999998
+    },
+    "(i)": {
+      "observed_median": 0.08,
+      "simulated_median": 0.068565,
+      "observed_n": 2160,
+      "simulated_n": 2160,
+      "observed_iqr": 0.060000000000000005,
+      "simulated_iqr": 0.017392500000000005
+    },
+    "(j)": {
+      "observed_median": 0.45,
+      "simulated_median": 0.1972,
+      "observed_n": 2160,
+      "simulated_n": 2160,
+      "observed_iqr": 0.33,
+      "simulated_iqr": 0.260075
+    }
+  }
+}

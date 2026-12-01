@@ -1,0 +1,64 @@
+{
+  "candidate_pool": [
+    "target_ewma_24",
+    "target_roll_mean_24",
+    "air_temperature__ewma6_lag0",
+    "air_temperature__ewma12_lag0",
+    "air_temperature",
+    "effluent_ph__ewma12_lag0",
+    "target_ewma_36",
+    "biological_inlet_ammonia__ewma12_lag0",
+    "effluent_scod__ewma12_lag0",
+    "effluent_flow__ewma24_lag0",
+    "air_temperature__ewma24_lag0",
+    "load_roll_mean_12",
+    "influent_roll_mean_12",
+    "biological_inlet_tp__ewma6_lag0",
+    "effluent_scod__ewma24_lag0",
+    "biological_inlet_tp__raw_lag24",
+    "effluent_flow__ewma12_lag0",
+    "air_temperature__raw_lag6",
+    "air_temperature__raw_lag12",
+    "load_ewma_12",
+    "east_aerobic2_tp__ewma24_lag0",
+    "target_ewma_slope_24",
+    "load_delta_36",
+    "effluent_scod__ewma6_lag0",
+    "west_aerobic2_tp__ewma24_lag0"
+  ],
+  "selected_features": [
+    "target_ewma_36",
+    "biological_inlet_tp__ewma6_lag0",
+    "target_ewma_slope_24",
+    "load_delta_36",
+    "west_aerobic2_tp__ewma24_lag0"
+  ],
+  "selected_configuration": {
+    "mode": "direct",
+    "params": {
+      "alpha": 0.01,
+      "epsilon": 1.5
+    },
+    "lookback": null,
+    "robust_score": 0.39988345088786686,
+    "val_r2": 0.40128802396642294,
+    "val_r2_std": 0.014045730785560762
+  },
+  "metrics": {
+    "R2": 0.7106643588935551,
+    "MAE": 0.7675389116000694,
+    "RMSE": 1.03184473173357,
+    "MAPE": 7.528249084237474
+  },
+  "phase_offset_h": 11.75,
+  "segment_absolute_offsets_h": [
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    12,
+    10
+  ]
+}

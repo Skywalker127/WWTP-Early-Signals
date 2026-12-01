@@ -1,0 +1,87 @@
+[
+  {
+    "rank": 1,
+    "feature": "scod77_history",
+    "importance": 0.015097263461026
+  },
+  {
+    "rank": 2,
+    "feature": "frsi114",
+    "importance": 0.011883300440884
+  },
+  {
+    "rank": 3,
+    "feature": "codcon114",
+    "importance": 0.003547530631308
+  },
+  {
+    "rank": 4,
+    "feature": "spcon114",
+    "importance": 0.002280112233581
+  },
+  {
+    "rank": 5,
+    "feature": "tpcon114",
+    "importance": 0.00217589901465
+  },
+  {
+    "rank": 6,
+    "feature": "temp",
+    "importance": 0.001925728608867
+  },
+  {
+    "rank": 7,
+    "feature": "tn77",
+    "importance": 0.001692266964274
+  },
+  {
+    "rank": 8,
+    "feature": "snh57",
+    "importance": 0.001346779141854
+  },
+  {
+    "rank": 9,
+    "feature": "snhcon114",
+    "importance": 0.000858624282238
+  },
+  {
+    "rank": 10,
+    "feature": "tkncon114",
+    "importance": 0.000722173273275
+  },
+  {
+    "rank": 11,
+    "feature": "scod57",
+    "importance": 0.00069790662904
+  },
+  {
+    "rank": 12,
+    "feature": "qcon79",
+    "importance": 0.000492671528089
+  },
+  {
+    "rank": 13,
+    "feature": "phcon114",
+    "importance": 0.000417417870223
+  },
+  {
+    "rank": 14,
+    "feature": "qconRAS",
+    "importance": 0.000165646588005
+  },
+  {
+    "rank": 15,
+    "feature": "qcon114",
+    "importance": 0.00012244625919
+  },
+  {
+    "rank": 16,
+    "feature": "qcon41",
+    "importance": 0.000102226605816
+  },
+  {
+    "rank": 17,
+    "feature": "setpsol40(2)",
+    "importance": 0.0
+  }
+]

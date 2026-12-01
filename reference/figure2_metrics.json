@@ -1,0 +1,70 @@
+{
+  "persistence": {
+    "R2": 0.6533306588183674,
+    "MAE": 0.8387391930835736,
+    "RMSE": 1.129460641216699,
+    "mean_signed_lag_h": 12.0,
+    "mean_absolute_offset_h": 12.0,
+    "segment_lags_h": [
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12
+    ]
+  },
+  "with_anoxic": {
+    "R2": 0.8253755019853992,
+    "MAE": 0.6191414236665861,
+    "RMSE": 0.8016152474108316,
+    "mean_signed_lag_h": 4.875,
+    "mean_absolute_offset_h": 5.125,
+    "segment_lags_h": [
+      8,
+      8,
+      12,
+      -1,
+      5,
+      2,
+      4,
+      1
+    ]
+  },
+  "without_anoxic_reselected": {
+    "R2": 0.7106643588935551,
+    "MAE": 0.7675389116000692,
+    "RMSE": 1.03184473173357,
+    "mean_signed_lag_h": 11.75,
+    "mean_absolute_offset_h": 11.75,
+    "segment_lags_h": [
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      12,
+      10
+    ]
+  },
+  "fixed_deletion": {
+    "R2": 0.6162042571704945,
+    "MAE": 0.92754034235007,
+    "RMSE": 1.1884022365667855,
+    "mean_signed_lag_h": 12.875,
+    "mean_absolute_offset_h": 12.875,
+    "segment_lags_h": [
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      13,
+      12
+    ]
+  }
+}

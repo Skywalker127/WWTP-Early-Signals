@@ -1,0 +1,302 @@
+[
+  {
+    "dataset": "SIM",
+    "edge": 0,
+    "span": 12,
+    "step": 3,
+    "lag_fixed": 4,
+    "lag_train": 4,
+    "r_full": 0.303236701466909,
+    "r_test": 0.277366765033172
+  },
+  {
+    "dataset": "SIM",
+    "edge": 0,
+    "span": 24,
+    "step": 6,
+    "lag_fixed": 4,
+    "lag_train": 4,
+    "r_full": 0.256778542187082,
+    "r_test": 0.224385723705845
+  },
+  {
+    "dataset": "SIM",
+    "edge": 0,
+    "span": 48,
+    "step": 12,
+    "lag_fixed": 4,
+    "lag_train": 4,
+    "r_full": 0.186696276486588,
+    "r_test": 0.125027109638526
+  },
+  {
+    "dataset": "REAL",
+    "edge": 0,
+    "span": 12,
+    "step": 3,
+    "lag_fixed": 4,
+    "lag_train": 3,
+    "r_full": 0.06667599935131,
+    "r_test": 0.022107450639282
+  },
+  {
+    "dataset": "REAL",
+    "edge": 0,
+    "span": 24,
+    "step": 6,
+    "lag_fixed": 4,
+    "lag_train": 2,
+    "r_full": 0.057738807190315,
+    "r_test": 0.097978441353122
+  },
+  {
+    "dataset": "REAL",
+    "edge": 0,
+    "span": 48,
+    "step": 12,
+    "lag_fixed": 4,
+    "lag_train": 30,
+    "r_full": 0.041750296776468,
+    "r_test": 0.075514604158829
+  },
+  {
+    "dataset": "SIM",
+    "edge": 1,
+    "span": 12,
+    "step": 3,
+    "lag_fixed": 1,
+    "lag_train": 1,
+    "r_full": 0.71976847754182,
+    "r_test": 0.623924554136777
+  },
+  {
+    "dataset": "SIM",
+    "edge": 1,
+    "span": 24,
+    "step": 6,
+    "lag_fixed": 1,
+    "lag_train": 1,
+    "r_full": 0.668423762717549,
+    "r_test": 0.624360310060256
+  },
+  {
+    "dataset": "SIM",
+    "edge": 1,
+    "span": 48,
+    "step": 12,
+    "lag_fixed": 1,
+    "lag_train": 1,
+    "r_full": 0.635253403004538,
+    "r_test": 0.64301857026975
+  },
+  {
+    "dataset": "REAL",
+    "edge": 1,
+    "span": 12,
+    "step": 3,
+    "lag_fixed": 0,
+    "lag_train": 0,
+    "r_full": 0.429025589607234,
+    "r_test": 0.535023866074842
+  },
+  {
+    "dataset": "REAL",
+    "edge": 1,
+    "span": 24,
+    "step": 6,
+    "lag_fixed": 0,
+    "lag_train": 0,
+    "r_full": 0.387060611894221,
+    "r_test": 0.515357084204339
+  },
+  {
+    "dataset": "REAL",
+    "edge": 1,
+    "span": 48,
+    "step": 12,
+    "lag_fixed": 0,
+    "lag_train": 0,
+    "r_full": 0.324234447798905,
+    "r_test": 0.490843192886618
+  },
+  {
+    "dataset": "SIM",
+    "edge": 2,
+    "span": 12,
+    "step": 3,
+    "lag_fixed": 6,
+    "lag_train": 6,
+    "r_full": 0.796386995422981,
+    "r_test": 0.917769222489894
+  },
+  {
+    "dataset": "SIM",
+    "edge": 2,
+    "span": 24,
+    "step": 6,
+    "lag_fixed": 6,
+    "lag_train": 6,
+    "r_full": 0.871522895230263,
+    "r_test": 0.949105292695796
+  },
+  {
+    "dataset": "SIM",
+    "edge": 2,
+    "span": 48,
+    "step": 12,
+    "lag_fixed": 6,
+    "lag_train": 7,
+    "r_full": 0.928527518659585,
+    "r_test": 0.972949948576796
+  },
+  {
+    "dataset": "REAL",
+    "edge": 2,
+    "span": 12,
+    "step": 3,
+    "lag_fixed": 6,
+    "lag_train": 0,
+    "r_full": 0.09167216900624,
+    "r_test": -0.199835535523088
+  },
+  {
+    "dataset": "REAL",
+    "edge": 2,
+    "span": 24,
+    "step": 6,
+    "lag_fixed": 6,
+    "lag_train": 0,
+    "r_full": 0.176638588307154,
+    "r_test": -0.173604506468803
+  },
+  {
+    "dataset": "REAL",
+    "edge": 2,
+    "span": 48,
+    "step": 12,
+    "lag_fixed": 6,
+    "lag_train": 2,
+    "r_full": 0.274937279399327,
+    "r_test": -0.061628747393412
+  },
+  {
+    "dataset": "SIM",
+    "edge": 3,
+    "span": 12,
+    "step": 3,
+    "lag_fixed": 5,
+    "lag_train": 4,
+    "r_full": 0.820735400063453,
+    "r_test": 0.74392734457178
+  },
+  {
+    "dataset": "SIM",
+    "edge": 3,
+    "span": 24,
+    "step": 6,
+    "lag_fixed": 5,
+    "lag_train": 5,
+    "r_full": 0.897497986666142,
+    "r_test": 0.806111835886887
+  },
+  {
+    "dataset": "SIM",
+    "edge": 3,
+    "span": 48,
+    "step": 12,
+    "lag_fixed": 5,
+    "lag_train": 5,
+    "r_full": 0.90878918713945,
+    "r_test": 0.810070163224823
+  },
+  {
+    "dataset": "REAL",
+    "edge": 3,
+    "span": 12,
+    "step": 3,
+    "lag_fixed": 2,
+    "lag_train": 2,
+    "r_full": 0.290769744460776,
+    "r_test": 0.270608336606901
+  },
+  {
+    "dataset": "REAL",
+    "edge": 3,
+    "span": 24,
+    "step": 6,
+    "lag_fixed": 2,
+    "lag_train": 3,
+    "r_full": 0.349510658332085,
+    "r_test": 0.325123647695952
+  },
+  {
+    "dataset": "REAL",
+    "edge": 3,
+    "span": 48,
+    "step": 12,
+    "lag_fixed": 2,
+    "lag_train": 4,
+    "r_full": 0.369564675420047,
+    "r_test": 0.343333083123208
+  },
+  {
+    "dataset": "SIM",
+    "edge": 4,
+    "span": 12,
+    "step": 3,
+    "lag_fixed": 10,
+    "lag_train": 9,
+    "r_full": 0.75669464974478,
+    "r_test": 0.755708207165563
+  },
+  {
+    "dataset": "SIM",
+    "edge": 4,
+    "span": 24,
+    "step": 6,
+    "lag_fixed": 10,
+    "lag_train": 10,
+    "r_full": 0.784771053290237,
+    "r_test": 0.824671494699166
+  },
+  {
+    "dataset": "SIM",
+    "edge": 4,
+    "span": 48,
+    "step": 12,
+    "lag_fixed": 10,
+    "lag_train": 10,
+    "r_full": 0.791176848777277,
+    "r_test": 0.864529145051902
+  },
+  {
+    "dataset": "REAL",
+    "edge": 4,
+    "span": 12,
+    "step": 3,
+    "lag_fixed": 13,
+    "lag_train": 13,
+    "r_full": 0.510368790625146,
+    "r_test": 0.593523665566546
+  },
+  {
+    "dataset": "REAL",
+    "edge": 4,
+    "span": 24,
+    "step": 6,
+    "lag_fixed": 13,
+    "lag_train": 13,
+    "r_full": 0.645640081906442,
+    "r_test": 0.738118038398271
+  },
+  {
+    "dataset": "REAL",
+    "edge": 4,
+    "span": 48,
+    "step": 12,
+    "lag_fixed": 13,
+    "lag_train": 13,
+    "r_full": 0.724281323281164,
+    "r_test": 0.820405402274606
+  }
+]

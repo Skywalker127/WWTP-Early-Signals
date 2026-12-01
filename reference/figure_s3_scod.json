@@ -1,0 +1,50 @@
+{
+  "task": "scod77_8h",
+  "configuration": {
+    "layers": 1,
+    "hidden_units": 64,
+    "lookback_h": 8,
+    "dropout": 0.0,
+    "optimizer": "AdamW",
+    "learning_rate": 0.002,
+    "weight_decay": 0.0001,
+    "loss": "Smooth L1",
+    "smooth_l1_beta": 0.5,
+    "gradient_clip_norm": 1.0,
+    "batch_size": 64,
+    "max_epochs": 20,
+    "patience": 4,
+    "seed": 42,
+    "scaling": "MinMax fit on 6300 pre-test rows",
+    "checkpoint": "epoch budget selected in later development fold, then refitted on all 6300 pre-test rows",
+    "refit_epochs": 11
+  },
+  "training": {
+    "refit_epochs": 11
+  },
+  "training_sequences": 6285,
+  "test_sequences": 663,
+  "metrics": {
+    "R2": 0.9533356420264254,
+    "MAE": 0.48498882105555474,
+    "RMSE": 0.6353464252492779
+  },
+  "phase": {
+    "phase_offset_h": 3.0,
+    "segment_offsets_h": [
+      7,
+      2,
+      0
+    ]
+  },
+  "flow_group_pi": {
+    "channels": [
+      "qcon114",
+      "qcon41",
+      "qconRAS"
+    ],
+    "mean_delta_rmse": 0.08857178940653,
+    "sd": 0.0042624654194837385,
+    "repeats": 6
+  }
+}

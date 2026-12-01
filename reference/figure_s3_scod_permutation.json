@@ -1,0 +1,104 @@
+[
+  {
+    "rank": 1,
+    "feature": "scod77_history",
+    "importance": 2.743255279694853,
+    "std": 0.052296302508329
+  },
+  {
+    "rank": 2,
+    "feature": "frsi114",
+    "importance": 1.214950076906878,
+    "std": 0.026424601225251
+  },
+  {
+    "rank": 3,
+    "feature": "codcon114",
+    "importance": 0.636901696049497,
+    "std": 0.015730937104035
+  },
+  {
+    "rank": 4,
+    "feature": "spcon114",
+    "importance": 0.168267743705655,
+    "std": 0.002524611395301
+  },
+  {
+    "rank": 5,
+    "feature": "qconRAS",
+    "importance": 0.058941673054498,
+    "std": 0.005621197181296
+  },
+  {
+    "rank": 6,
+    "feature": "snhcon114",
+    "importance": 0.051683215468046,
+    "std": 0.005375640995962
+  },
+  {
+    "rank": 7,
+    "feature": "qcon41",
+    "importance": 0.041226756371614,
+    "std": 0.001268738716325
+  },
+  {
+    "rank": 8,
+    "feature": "tpcon114",
+    "importance": 0.039044487568944,
+    "std": 0.00253642404787
+  },
+  {
+    "rank": 9,
+    "feature": "tn77",
+    "importance": 0.033685217981457,
+    "std": 0.003368635031532
+  },
+  {
+    "rank": 10,
+    "feature": "temp",
+    "importance": 0.021603338644214,
+    "std": 0.00286205806868
+  },
+  {
+    "rank": 11,
+    "feature": "qcon79",
+    "importance": 0.017149777533842,
+    "std": 0.00492235665064
+  },
+  {
+    "rank": 12,
+    "feature": "qcon114",
+    "importance": 0.015044764362392,
+    "std": 0.003750189622063
+  },
+  {
+    "rank": 13,
+    "feature": "tkncon114",
+    "importance": 0.011554059882655,
+    "std": 0.001011649804575
+  },
+  {
+    "rank": 14,
+    "feature": "phcon114",
+    "importance": 0.003005064223828,
+    "std": 0.000894644449071
+  },
+  {
+    "rank": 15,
+    "feature": "setpsol40(2)",
+    "importance": 0.0,
+    "std": 0.0
+  },
+  {
+    "rank": 16,
+    "feature": "snh57",
+    "importance": -0.017526389529645,
+    "std": 0.001728874521351
+  },
+  {
+    "rank": 17,
+    "feature": "scod57",
+    "importance": -0.042365933716945,
+    "std": 0.007375555702941
+  }
+]

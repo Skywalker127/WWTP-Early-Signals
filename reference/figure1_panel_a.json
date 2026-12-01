@@ -1,0 +1,194 @@
+[
+  {
+    "task": "plant_a_scod_8h",
+    "arm": "full_target_history",
+    "family": "GRU",
+    "forced_mode": "delta",
+    "R2": 0.667599302110428,
+    "seg_abs_phase_h": 8.0
+  },
+  {
+    "task": "plant_a_scod_8h",
+    "arm": "restricted_target_history",
+    "family": "Huber",
+    "forced_mode": "direct",
+    "R2": 0.691144517154398,
+    "seg_abs_phase_h": 8.0
+  },
+  {
+    "task": "plant_a_scod_8h",
+    "arm": "restricted_target_history",
+    "family": "LSTM",
+    "forced_mode": "delta",
+    "R2": 0.665203617612198,
+    "seg_abs_phase_h": 8.0
+  },
+  {
+    "task": "plant_a_scod_8h",
+    "arm": "restricted_target_history",
+    "family": "Ridge",
+    "forced_mode": "direct",
+    "R2": 0.691472711234546,
+    "seg_abs_phase_h": 8.0
+  },
+  {
+    "task": "plant_a_scod_8h",
+    "arm": "restricted_target_history",
+    "family": "LightGBM",
+    "forced_mode": "direct",
+    "R2": 0.68515823818503,
+    "seg_abs_phase_h": 9.0
+  },
+  {
+    "task": "plant_a_scod_8h",
+    "arm": "restricted_target_history",
+    "family": "XGBoost",
+    "forced_mode": "delta",
+    "R2": 0.651487732574758,
+    "seg_abs_phase_h": 8.0
+  },
+  {
+    "task": "plant_a_tn_12h",
+    "arm": "restricted_target_history",
+    "family": "GRU",
+    "forced_mode": "delta",
+    "R2": 0.831068790373173,
+    "seg_abs_phase_h": 8.75
+  },
+  {
+    "task": "plant_a_tn_12h",
+    "arm": "restricted_target_history",
+    "family": "Huber",
+    "forced_mode": "delta",
+    "R2": 0.841972915809012,
+    "seg_abs_phase_h": 9.125
+  },
+  {
+    "task": "plant_a_tn_12h",
+    "arm": "restricted_target_history",
+    "family": "LSTM",
+    "forced_mode": "delta",
+    "R2": 0.810249810339965,
+    "seg_abs_phase_h": 9.75
+  },
+  {
+    "task": "plant_a_tn_12h",
+    "arm": "restricted_target_history",
+    "family": "Ridge",
+    "forced_mode": "delta",
+    "R2": 0.822775122521802,
+    "seg_abs_phase_h": 9.25
+  },
+  {
+    "task": "plant_a_tn_12h",
+    "arm": "full_target_history",
+    "family": "LightGBM",
+    "forced_mode": "delta",
+    "R2": 0.821873965791562,
+    "seg_abs_phase_h": 6.25
+  },
+  {
+    "task": "plant_a_tn_12h",
+    "arm": "full_target_history",
+    "family": "XGBoost",
+    "forced_mode": "delta",
+    "R2": 0.817378882054218,
+    "seg_abs_phase_h": 6.625
+  },
+  {
+    "task": "plant_b_tn_4h",
+    "arm": "full_target_history",
+    "family": "GRU",
+    "forced_mode": "delta",
+    "R2": 0.777603208566394,
+    "seg_abs_phase_h": 2.714285714285714
+  },
+  {
+    "task": "plant_b_tn_4h",
+    "arm": "full_target_history",
+    "family": "Huber",
+    "forced_mode": "direct",
+    "R2": 0.783857563589724,
+    "seg_abs_phase_h": 2.857142857142857
+  },
+  {
+    "task": "plant_b_tn_4h",
+    "arm": "restricted_target_history",
+    "family": "LSTM",
+    "forced_mode": "delta",
+    "R2": 0.701956374233086,
+    "seg_abs_phase_h": 2.142857142857143
+  },
+  {
+    "task": "plant_b_tn_4h",
+    "arm": "restricted_target_history",
+    "family": "Ridge",
+    "forced_mode": "delta",
+    "R2": 0.778349525635763,
+    "seg_abs_phase_h": 3.0
+  },
+  {
+    "task": "plant_b_tn_4h",
+    "arm": "full_target_history",
+    "family": "LightGBM",
+    "forced_mode": "delta",
+    "R2": 0.733226873941043,
+    "seg_abs_phase_h": 2.714285714285714
+  },
+  {
+    "task": "plant_b_tn_4h",
+    "arm": "full_target_history",
+    "family": "XGBoost",
+    "forced_mode": "delta",
+    "R2": 0.71841570631093,
+    "seg_abs_phase_h": 2.571428571428572
+  },
+  {
+    "task": "plant_b_cod_12h",
+    "arm": "restricted_target_history",
+    "family": "GRU",
+    "forced_mode": "delta",
+    "R2": 0.667121335914206,
+    "seg_abs_phase_h": 10.571428571428571
+  },
+  {
+    "task": "plant_b_cod_12h",
+    "arm": "restricted_target_history",
+    "family": "Huber",
+    "forced_mode": "delta",
+    "R2": 0.635536499298779,
+    "seg_abs_phase_h": 12.571428571428571
+  },
+  {
+    "task": "plant_b_cod_12h",
+    "arm": "restricted_target_history",
+    "family": "LSTM",
+    "forced_mode": "delta",
+    "R2": 0.622626257381083,
+    "seg_abs_phase_h": 12.0
+  },
+  {
+    "task": "plant_b_cod_12h",
+    "arm": "restricted_target_history",
+    "family": "Ridge",
+    "forced_mode": "delta",
+    "R2": 0.639569871286868,
+    "seg_abs_phase_h": 14.285714285714286
+  },
+  {
+    "task": "plant_b_cod_12h",
+    "arm": "restricted_target_history",
+    "family": "LightGBM",
+    "forced_mode": "delta",
+    "R2": 0.349883143621041,
+    "seg_abs_phase_h": 11.285714285714286
+  },
+  {
+    "task": "plant_b_cod_12h",
+    "arm": "restricted_target_history",
+    "family": "XGBoost",
+    "forced_mode": "delta",
+    "R2": 0.474400483212603,
+    "seg_abs_phase_h": 12.142857142857142
+  }
+]

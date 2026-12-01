@@ -1,0 +1,34 @@
+[
+  {
+    "task": "plant_a_scod_8h",
+    "arm": "restricted_target_history",
+    "family": "Ridge",
+    "forced_mode": "direct",
+    "R2": 0.691472711234546,
+    "seg_abs_phase_h": 8.0
+  },
+  {
+    "task": "plant_a_tn_12h",
+    "arm": "restricted_target_history",
+    "family": "Huber",
+    "forced_mode": "direct",
+    "R2": 0.825375501985398,
+    "seg_abs_phase_h": 5.125
+  },
+  {
+    "task": "plant_b_tn_4h",
+    "arm": "full_target_history",
+    "family": "GRU",
+    "forced_mode": "delta",
+    "R2": 0.777603208566394,
+    "seg_abs_phase_h": 2.714285714285714
+  },
+  {
+    "task": "plant_b_cod_12h",
+    "arm": "restricted_target_history",
+    "family": "GRU",
+    "forced_mode": "delta",
+    "R2": 0.667121335914206,
+    "seg_abs_phase_h": 10.571428571428571
+  }
+]

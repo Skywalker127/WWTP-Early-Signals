@@ -1,0 +1,198 @@
+[
+  {
+    "dataset": "A",
+    "label": "Influent pH",
+    "n": 7000,
+    "modified_n": 266,
+    "modified_pct": 3.8
+  },
+  {
+    "dataset": "A",
+    "label": "Biological-inlet flow",
+    "n": 7000,
+    "modified_n": 40,
+    "modified_pct": 0.57
+  },
+  {
+    "dataset": "A",
+    "label": "Effluent ammonia nitrogen",
+    "n": 7000,
+    "modified_n": 3,
+    "modified_pct": 0.04
+  },
+  {
+    "dataset": "A",
+    "label": "Final-effluent TP",
+    "n": 7000,
+    "modified_n": 3,
+    "modified_pct": 0.04
+  },
+  {
+    "dataset": "A",
+    "label": "Effluent TN",
+    "n": 7000,
+    "modified_n": 5,
+    "modified_pct": 0.07
+  },
+  {
+    "dataset": "A",
+    "label": "Effluent pH",
+    "n": 7000,
+    "modified_n": 1,
+    "modified_pct": 0.01
+  },
+  {
+    "dataset": "A",
+    "label": "Estimated effluent SCOD",
+    "n": 7000,
+    "modified_n": 105,
+    "modified_pct": 1.5
+  },
+  {
+    "dataset": "A",
+    "label": "Biological-inlet COD",
+    "n": 7000,
+    "modified_n": 133,
+    "modified_pct": 1.9
+  },
+  {
+    "dataset": "A",
+    "label": "Biological-inlet TP",
+    "n": 7000,
+    "modified_n": 13,
+    "modified_pct": 0.19
+  },
+  {
+    "dataset": "A",
+    "label": "Biological-inlet TN",
+    "n": 7000,
+    "modified_n": 45,
+    "modified_pct": 0.64
+  },
+  {
+    "dataset": "A",
+    "label": "West anoxic SCOD",
+    "n": 7000,
+    "modified_n": 43,
+    "modified_pct": 0.61
+  },
+  {
+    "dataset": "A",
+    "label": "East anoxic SCOD",
+    "n": 7000,
+    "modified_n": 60,
+    "modified_pct": 0.86
+  },
+  {
+    "dataset": "A",
+    "label": "West anoxic TN",
+    "n": 7000,
+    "modified_n": 37,
+    "modified_pct": 0.53
+  },
+  {
+    "dataset": "A",
+    "label": "East anoxic TN",
+    "n": 7000,
+    "modified_n": 46,
+    "modified_pct": 0.66
+  },
+  {
+    "dataset": "A",
+    "label": "West aerobic-section 2 ammonia",
+    "n": 7000,
+    "modified_n": 3,
+    "modified_pct": 0.04
+  },
+  {
+    "dataset": "A",
+    "label": "East aerobic-section 2 ammonia",
+    "n": 7000,
+    "modified_n": 4,
+    "modified_pct": 0.06
+  },
+  {
+    "dataset": "A",
+    "label": "West aerobic-section 2 SCOD",
+    "n": 7000,
+    "modified_n": 31,
+    "modified_pct": 0.44
+  },
+  {
+    "dataset": "A",
+    "label": "East aerobic-section 2 SCOD",
+    "n": 7000,
+    "modified_n": 640,
+    "modified_pct": 9.14
+  },
+  {
+    "dataset": "A",
+    "label": "West aerobic-section 2 TP",
+    "n": 7000,
+    "modified_n": 1357,
+    "modified_pct": 19.39
+  },
+  {
+    "dataset": "A",
+    "label": "East aerobic-section 2 TP",
+    "n": 7000,
+    "modified_n": 1382,
+    "modified_pct": 19.74
+  },
+  {
+    "dataset": "B",
+    "label": "Influent COD",
+    "n": 6555,
+    "modified_n": 11,
+    "modified_pct": 0.17
+  },
+  {
+    "dataset": "B",
+    "label": "Effluent COD",
+    "n": 6555,
+    "modified_n": 9,
+    "modified_pct": 0.14
+  },
+  {
+    "dataset": "B",
+    "label": "Effluent ammonia nitrogen",
+    "n": 6555,
+    "modified_n": 4,
+    "modified_pct": 0.06
+  },
+  {
+    "dataset": "B",
+    "label": "Final-effluent TP",
+    "n": 6555,
+    "modified_n": 1,
+    "modified_pct": 0.02
+  },
+  {
+    "dataset": "B",
+    "label": "Total effluent flow",
+    "n": 6555,
+    "modified_n": 214,
+    "modified_pct": 3.26
+  },
+  {
+    "dataset": "B",
+    "label": "Phase II influent flow",
+    "n": 6555,
+    "modified_n": 3,
+    "modified_pct": 0.05
+  },
+  {
+    "dataset": "B",
+    "label": "Phase II effluent flow",
+    "n": 6555,
+    "modified_n": 10,
+    "modified_pct": 0.15
+  },
+  {
+    "dataset": "B",
+    "label": "Phase I effluent flow",
+    "n": 6555,
+    "modified_n": 223,
+    "modified_pct": 3.4
+  }
+]
